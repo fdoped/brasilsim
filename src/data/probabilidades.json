@@ -1,6 +1,6 @@
 {
   "competicao": "Série A",
-  "atualizado_em": "2026-11-29T14:33:12.954101-03:00",
+  "atualizado_em": "2026-11-30T19:13:40.939827-03:00",
   "fonte": "ge.globo",
   "nsim": 30000,
   "sigma": 0.4,
@@ -23,20 +23,20 @@
       "posicao_atual": 1,
       "time": "Flamengo",
       "slug": "flamengo",
-      "pts": 80,
-      "j": 36,
-      "gp": 74,
-      "gc": 31,
+      "pts": 81,
+      "j": 37,
+      "gp": 76,
+      "gc": 33,
       "sg": 43,
       "vitorias": 24,
-      "empates": 8,
+      "empates": 9,
       "derrotas": 4,
-      "aproveitamento": 74,
+      "aproveitamento": 72,
       "ultimos_jogos": [
         "v",
         "v",
         "v",
-        "v",
+        "e",
         "e"
       ],
       "por_modelo": {
@@ -140,20 +140,20 @@
       "time": "Athletico-PR",
       "slug": "athletico-pr",
       "pts": 57,
-      "j": 36,
+      "j": 37,
       "gp": 56,
-      "gc": 47,
-      "sg": 9,
+      "gc": 50,
+      "sg": 6,
       "vitorias": 16,
       "empates": 9,
-      "derrotas": 11,
-      "aproveitamento": 52,
+      "derrotas": 12,
+      "aproveitamento": 51,
       "ultimos_jogos": [
-        "e",
         "d",
         "d",
         "d",
-        "v"
+        "v",
+        "d"
       ],
       "por_modelo": {
         "poisson": 0.0,
@@ -161,7 +161,7 @@
         "elo": 0.0
       },
       "titulo": 0.0,
-      "g5": 74.1,
+      "g5": 50.6,
       "z4": 0.0
     },
     {
@@ -190,28 +190,28 @@
         "elo": 0.0
       },
       "titulo": 0.0,
-      "g5": 21.0,
+      "g5": 49.4,
       "z4": 0.0
     },
     {
       "posicao_atual": 7,
-      "time": "Atlético-MG",
-      "slug": "atletico-mg",
-      "pts": 52,
-      "j": 36,
-      "gp": 45,
-      "gc": 41,
-      "sg": 4,
+      "time": "Santos",
+      "slug": "santos",
+      "pts": 53,
+      "j": 37,
+      "gp": 54,
+      "gc": 53,
+      "sg": 1,
       "vitorias": 14,
-      "empates": 10,
+      "empates": 11,
       "derrotas": 12,
-      "aproveitamento": 48,
+      "aproveitamento": 47,
       "ultimos_jogos": [
-        "d",
-        "d",
-        "d",
         "e",
-        "e"
+        "d",
+        "v",
+        "d",
+        "v"
       ],
       "por_modelo": {
         "poisson": 0.0,
@@ -219,22 +219,80 @@
         "elo": 0.0
       },
       "titulo": 0.0,
-      "g5": 4.8,
+      "g5": 0.0,
       "z4": 0.0
     },
     {
       "posicao_atual": 8,
+      "time": "Atlético-MG",
+      "slug": "atletico-mg",
+      "pts": 52,
+      "j": 37,
+      "gp": 45,
+      "gc": 43,
+      "sg": 2,
+      "vitorias": 14,
+      "empates": 10,
+      "derrotas": 13,
+      "aproveitamento": 46,
+      "ultimos_jogos": [
+        "d",
+        "d",
+        "e",
+        "e",
+        "d"
+      ],
+      "por_modelo": {
+        "poisson": 0.0,
+        "dixon_coles": 0.0,
+        "elo": 0.0
+      },
+      "titulo": 0.0,
+      "g5": 0.0,
+      "z4": 0.0
+    },
+    {
+      "posicao_atual": 9,
       "time": "RB Bragantino",
       "slug": "rb-bragantino",
       "pts": 50,
-      "j": 36,
+      "j": 37,
       "gp": 46,
-      "gc": 41,
-      "sg": 5,
+      "gc": 42,
+      "sg": 4,
       "vitorias": 14,
       "empates": 8,
-      "derrotas": 14,
-      "aproveitamento": 46,
+      "derrotas": 15,
+      "aproveitamento": 45,
+      "ultimos_jogos": [
+        "v",
+        "v",
+        "d",
+        "v",
+        "d"
+      ],
+      "por_modelo": {
+        "poisson": 0.0,
+        "dixon_coles": 0.0,
+        "elo": 0.0
+      },
+      "titulo": 0.0,
+      "g5": 0.0,
+      "z4": 0.0
+    },
+    {
+      "posicao_atual": 10,
+      "time": "Vasco",
+      "slug": "vasco",
+      "pts": 50,
+      "j": 37,
+      "gp": 49,
+      "gc": 52,
+      "sg": -3,
+      "vitorias": 14,
+      "empates": 8,
+      "derrotas": 15,
+      "aproveitamento": 45,
       "ultimos_jogos": [
         "d",
         "v",
@@ -252,36 +310,7 @@
       "z4": 0.0
     },
     {
-      "posicao_atual": 9,
-      "time": "Santos",
-      "slug": "santos",
-      "pts": 50,
-      "j": 36,
-      "gp": 51,
-      "gc": 51,
-      "sg": 0,
-      "vitorias": 13,
-      "empates": 11,
-      "derrotas": 12,
-      "aproveitamento": 46,
-      "ultimos_jogos": [
-        "e",
-        "e",
-        "d",
-        "v",
-        "d"
-      ],
-      "por_modelo": {
-        "poisson": 0.0,
-        "dixon_coles": 0.0,
-        "elo": 0.0
-      },
-      "titulo": 0.0,
-      "g5": 0.0,
-      "z4": 0.0
-    },
-    {
-      "posicao_atual": 10,
+      "posicao_atual": 11,
       "time": "São Paulo",
       "slug": "sao-paulo",
       "pts": 48,
@@ -310,20 +339,49 @@
       "z4": 0.0
     },
     {
-      "posicao_atual": 11,
-      "time": "Vasco",
-      "slug": "vasco",
-      "pts": 47,
-      "j": 36,
-      "gp": 47,
-      "gc": 52,
-      "sg": -5,
-      "vitorias": 13,
-      "empates": 8,
+      "posicao_atual": 12,
+      "time": "Coritiba",
+      "slug": "coritiba",
+      "pts": 46,
+      "j": 37,
+      "gp": 43,
+      "gc": 54,
+      "sg": -11,
+      "vitorias": 12,
+      "empates": 10,
       "derrotas": 15,
-      "aproveitamento": 43,
+      "aproveitamento": 41,
       "ultimos_jogos": [
         "v",
+        "d",
+        "d",
+        "v",
+        "e"
+      ],
+      "por_modelo": {
+        "poisson": 0.0,
+        "dixon_coles": 0.0,
+        "elo": 0.0
+      },
+      "titulo": 0.0,
+      "g5": 0.0,
+      "z4": 0.0
+    },
+    {
+      "posicao_atual": 15,
+      "time": "Vitória",
+      "slug": "vitoria",
+      "pts": 44,
+      "j": 37,
+      "gp": 44,
+      "gc": 57,
+      "sg": -13,
+      "vitorias": 12,
+      "empates": 8,
+      "derrotas": 17,
+      "aproveitamento": 39,
+      "ultimos_jogos": [
+        "d",
         "d",
         "v",
         "v",
@@ -336,55 +394,26 @@
       },
       "titulo": 0.0,
       "g5": 0.0,
-      "z4": 0.0
-    },
-    {
-      "posicao_atual": 12,
-      "time": "Coritiba",
-      "slug": "coritiba",
-      "pts": 45,
-      "j": 36,
-      "gp": 41,
-      "gc": 52,
-      "sg": -11,
-      "vitorias": 12,
-      "empates": 9,
-      "derrotas": 15,
-      "aproveitamento": 41,
-      "ultimos_jogos": [
-        "d",
-        "v",
-        "d",
-        "d",
-        "v"
-      ],
-      "por_modelo": {
-        "poisson": 0.0,
-        "dixon_coles": 0.0,
-        "elo": 0.0
-      },
-      "titulo": 0.0,
-      "g5": 0.0,
-      "z4": 0.2
+      "z4": 26.5
     },
     {
       "posicao_atual": 13,
-      "time": "Vitória",
-      "slug": "vitoria",
+      "time": "Corinthians",
+      "slug": "corinthians",
       "pts": 44,
-      "j": 36,
-      "gp": 42,
-      "gc": 54,
-      "sg": -12,
-      "vitorias": 12,
-      "empates": 8,
-      "derrotas": 16,
-      "aproveitamento": 40,
+      "j": 37,
+      "gp": 44,
+      "gc": 44,
+      "sg": 0,
+      "vitorias": 11,
+      "empates": 11,
+      "derrotas": 15,
+      "aproveitamento": 39,
       "ultimos_jogos": [
-        "e",
-        "d",
-        "d",
         "v",
+        "e",
+        "v",
+        "e",
         "v"
       ],
       "por_modelo": {
@@ -394,10 +423,39 @@
       },
       "titulo": 0.0,
       "g5": 0.0,
-      "z4": 2.9
+      "z4": 0.1
     },
     {
       "posicao_atual": 14,
+      "time": "Mirassol",
+      "slug": "mirassol",
+      "pts": 44,
+      "j": 37,
+      "gp": 42,
+      "gc": 49,
+      "sg": -7,
+      "vitorias": 11,
+      "empates": 11,
+      "derrotas": 15,
+      "aproveitamento": 39,
+      "ultimos_jogos": [
+        "d",
+        "v",
+        "e",
+        "d",
+        "v"
+      ],
+      "por_modelo": {
+        "poisson": 0.0,
+        "dixon_coles": 0.0,
+        "elo": 0.0
+      },
+      "titulo": 0.0,
+      "g5": 0.0,
+      "z4": 7.0
+    },
+    {
+      "posicao_atual": 16,
       "time": "Botafogo",
       "slug": "botafogo",
       "pts": 43,
@@ -423,55 +481,26 @@
       },
       "titulo": 0.0,
       "g5": 0.0,
-      "z4": 8.9
+      "z4": 35.5
     },
     {
-      "posicao_atual": 15,
-      "time": "Corinthians",
-      "slug": "corinthians",
+      "posicao_atual": 17,
+      "time": "Internacional",
+      "slug": "internacional",
       "pts": 41,
-      "j": 36,
-      "gp": 41,
-      "gc": 43,
-      "sg": -2,
-      "vitorias": 10,
-      "empates": 11,
-      "derrotas": 15,
-      "aproveitamento": 37,
-      "ultimos_jogos": [
-        "d",
-        "v",
-        "e",
-        "v",
-        "e"
-      ],
-      "por_modelo": {
-        "poisson": 0.0,
-        "dixon_coles": 0.0,
-        "elo": 0.0
-      },
-      "titulo": 0.0,
-      "g5": 0.0,
-      "z4": 20.2
-    },
-    {
-      "posicao_atual": 16,
-      "time": "Grêmio",
-      "slug": "gremio",
-      "pts": 41,
-      "j": 36,
-      "gp": 40,
-      "gc": 47,
+      "j": 37,
+      "gp": 42,
+      "gc": 49,
       "sg": -7,
       "vitorias": 10,
       "empates": 11,
-      "derrotas": 15,
-      "aproveitamento": 37,
+      "derrotas": 16,
+      "aproveitamento": 36,
       "ultimos_jogos": [
-        "v",
+        "d",
         "v",
         "d",
-        "e",
+        "d",
         "v"
       ],
       "por_modelo": {
@@ -481,55 +510,26 @@
       },
       "titulo": 0.0,
       "g5": 0.0,
-      "z4": 60.9
-    },
-    {
-      "posicao_atual": 17,
-      "time": "Mirassol",
-      "slug": "mirassol",
-      "pts": 41,
-      "j": 36,
-      "gp": 39,
-      "gc": 49,
-      "sg": -10,
-      "vitorias": 10,
-      "empates": 11,
-      "derrotas": 15,
-      "aproveitamento": 37,
-      "ultimos_jogos": [
-        "e",
-        "d",
-        "v",
-        "e",
-        "d"
-      ],
-      "por_modelo": {
-        "poisson": 0.0,
-        "dixon_coles": 0.0,
-        "elo": 0.0
-      },
-      "titulo": 0.0,
-      "g5": 0.0,
-      "z4": 28.7
+      "z4": 60.0
     },
     {
       "posicao_atual": 18,
-      "time": "Internacional",
-      "slug": "internacional",
-      "pts": 38,
-      "j": 36,
+      "time": "Grêmio",
+      "slug": "gremio",
+      "pts": 41,
+      "j": 37,
       "gp": 41,
-      "gc": 49,
-      "sg": -8,
-      "vitorias": 9,
+      "gc": 50,
+      "sg": -9,
+      "vitorias": 10,
       "empates": 11,
       "derrotas": 16,
-      "aproveitamento": 35,
+      "aproveitamento": 36,
       "ultimos_jogos": [
         "v",
         "d",
+        "e",
         "v",
-        "d",
         "d"
       ],
       "por_modelo": {
@@ -539,7 +539,7 @@
       },
       "titulo": 0.0,
       "g5": 0.0,
-      "z4": 78.2
+      "z4": 70.9
     },
     {
       "posicao_atual": 19,
@@ -602,130 +602,188 @@
   ],
   "proximos_jogos": [
     {
-      "mandante": "Coritiba",
-      "visitante": "Flamengo",
-      "casa": 15.1,
-      "empate": 20.0,
-      "fora": 64.9,
+      "mandante": "Flamengo",
+      "visitante": "Chapecoense",
+      "casa": 86.0,
+      "empate": 9.7,
+      "fora": 4.2,
       "gols_esperados": [
-        0.99,
-        2.24
+        3.34,
+        0.67
       ],
       "top_placares": [
         {
-          "placar": "0x2",
-          "prob": 10.0
+          "placar": "3x0",
+          "prob": 11.9
         },
         {
-          "placar": "1x2",
+          "placar": "2x0",
+          "prob": 10.7
+        },
+        {
+          "placar": "4x0",
           "prob": 9.9
-        },
-        {
-          "placar": "1x1",
-          "prob": 9.3
         }
       ],
-      "placar_provavel": "0x2",
-      "provavel": "fora",
-      "data": "2026-11-29T16:00",
-      "sede": "Couto Pereira"
+      "placar_provavel": "3x0",
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Maracanã"
     },
     {
-      "mandante": "Vitória",
-      "visitante": "Santos",
-      "casa": 35.2,
-      "empate": 25.0,
-      "fora": 39.8,
+      "mandante": "Vasco",
+      "visitante": "Vitória",
+      "casa": 49.1,
+      "empate": 24.4,
+      "fora": 26.5,
       "gols_esperados": [
-        1.5,
-        1.6
+        1.78,
+        1.26
       ],
       "top_placares": [
         {
           "placar": "1x1",
-          "prob": 11.4
-        },
-        {
-          "placar": "1x2",
-          "prob": 8.7
+          "prob": 11.3
         },
         {
           "placar": "2x1",
-          "prob": 8.1
-        }
-      ],
-      "placar_provavel": "1x1",
-      "provavel": "fora",
-      "data": "2026-11-29T16:00",
-      "sede": "Barradão"
-    },
-    {
-      "mandante": "Corinthians",
-      "visitante": "Grêmio",
-      "casa": 44.7,
-      "empate": 28.6,
-      "fora": 26.8,
-      "gols_esperados": [
-        1.37,
-        1.0
-      ],
-      "top_placares": [
-        {
-          "placar": "1x1",
-          "prob": 13.5
+          "prob": 9.6
         },
         {
           "placar": "1x0",
-          "prob": 12.2
-        },
-        {
-          "placar": "0x0",
-          "prob": 10.0
+          "prob": 8.0
         }
       ],
       "placar_provavel": "1x1",
       "provavel": "casa",
-      "data": "2026-11-29T18:30",
-      "sede": "Neo Química Arena"
+      "data": "2026-12-02T21:30",
+      "sede": "São Januário"
     },
     {
-      "mandante": "Mirassol",
-      "visitante": "Athletico-PR",
-      "casa": 31.0,
-      "empate": 25.6,
-      "fora": 43.4,
+      "mandante": "Santos",
+      "visitante": "Botafogo",
+      "casa": 51.5,
+      "empate": 22.5,
+      "fora": 26.0,
       "gols_esperados": [
-        1.32,
-        1.6
+        2.03,
+        1.4
       ],
       "top_placares": [
         {
           "placar": "1x1",
-          "prob": 12.0
+          "prob": 9.7
         },
         {
-          "placar": "1x2",
-          "prob": 9.1
+          "placar": "2x1",
+          "prob": 9.4
         },
         {
-          "placar": "0x1",
-          "prob": 8.1
+          "placar": "2x0",
+          "prob": 6.7
         }
       ],
       "placar_provavel": "1x1",
-      "provavel": "fora",
-      "data": "2026-11-29T18:30",
-      "sede": "Maião"
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Vila Belmiro"
     },
     {
-      "mandante": "Internacional",
-      "visitante": "RB Bragantino",
-      "casa": 34.0,
-      "empate": 28.0,
-      "fora": 38.0,
+      "mandante": "Palmeiras",
+      "visitante": "Coritiba",
+      "casa": 70.5,
+      "empate": 19.3,
+      "fora": 10.2,
       "gols_esperados": [
-        1.23,
+        2.15,
+        0.68
+      ],
+      "top_placares": [
+        {
+          "placar": "2x0",
+          "prob": 13.7
+        },
+        {
+          "placar": "1x0",
+          "prob": 12.3
+        },
+        {
+          "placar": "3x0",
+          "prob": 9.8
+        }
+      ],
+      "placar_provavel": "2x0",
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Nubank Parque"
+    },
+    {
+      "mandante": "RB Bragantino",
+      "visitante": "Fluminense",
+      "casa": 36.8,
+      "empate": 27.4,
+      "fora": 35.8,
+      "gols_esperados": [
+        1.34,
         1.31
+      ],
+      "top_placares": [
+        {
+          "placar": "1x1",
+          "prob": 13.0
+        },
+        {
+          "placar": "1x0",
+          "prob": 8.8
+        },
+        {
+          "placar": "0x1",
+          "prob": 8.7
+        }
+      ],
+      "placar_provavel": "1x1",
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Cícero de Souza Marques"
+    },
+    {
+      "mandante": "Cruzeiro",
+      "visitante": "Internacional",
+      "casa": 53.3,
+      "empate": 23.7,
+      "fora": 22.9,
+      "gols_esperados": [
+        1.86,
+        1.15
+      ],
+      "top_placares": [
+        {
+          "placar": "1x1",
+          "prob": 11.1
+        },
+        {
+          "placar": "2x1",
+          "prob": 9.8
+        },
+        {
+          "placar": "1x0",
+          "prob": 8.6
+        }
+      ],
+      "placar_provavel": "1x1",
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Mineirão"
+    },
+    {
+      "mandante": "Grêmio",
+      "visitante": "Mirassol",
+      "casa": 40.7,
+      "empate": 28.1,
+      "fora": 31.2,
+      "gols_esperados": [
+        1.35,
+        1.15
       ],
       "top_placares": [
         {
@@ -733,28 +791,86 @@
           "prob": 13.4
         },
         {
-          "placar": "0x1",
-          "prob": 9.7
+          "placar": "1x0",
+          "prob": 10.4
+        },
+        {
+          "placar": "0x0",
+          "prob": 8.8
+        }
+      ],
+      "placar_provavel": "1x1",
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Arena do Grêmio"
+    },
+    {
+      "mandante": "Athletico-PR",
+      "visitante": "São Paulo",
+      "casa": 45.0,
+      "empate": 26.5,
+      "fora": 28.6,
+      "gols_esperados": [
+        1.54,
+        1.18
+      ],
+      "top_placares": [
+        {
+          "placar": "1x1",
+          "prob": 12.6
         },
         {
           "placar": "1x0",
+          "prob": 9.6
+        },
+        {
+          "placar": "2x1",
+          "prob": 9.2
+        }
+      ],
+      "placar_provavel": "1x1",
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Arena da Baixada"
+    },
+    {
+      "mandante": "Bahia",
+      "visitante": "Atlético-MG",
+      "casa": 43.8,
+      "empate": 27.0,
+      "fora": 29.2,
+      "gols_esperados": [
+        1.48,
+        1.16
+      ],
+      "top_placares": [
+        {
+          "placar": "1x1",
+          "prob": 12.9
+        },
+        {
+          "placar": "1x0",
+          "prob": 10.0
+        },
+        {
+          "placar": "2x1",
           "prob": 9.1
         }
       ],
       "placar_provavel": "1x1",
-      "provavel": "fora",
-      "data": "2026-11-29T18:30",
-      "sede": "Beira-Rio"
+      "provavel": "casa",
+      "data": "2026-12-02T21:30",
+      "sede": "Arena Fonte Nova"
     },
     {
-      "mandante": "Atlético-MG",
-      "visitante": "Vasco",
-      "casa": 48.1,
-      "empate": 26.0,
-      "fora": 25.9,
+      "mandante": "Remo",
+      "visitante": "Corinthians",
+      "casa": 30.6,
+      "empate": 26.2,
+      "fora": 43.2,
       "gols_esperados": [
-        1.61,
-        1.12
+        1.26,
+        1.55
       ],
       "top_placares": [
         {
@@ -762,18 +878,18 @@
           "prob": 12.4
         },
         {
-          "placar": "1x0",
-          "prob": 9.9
+          "placar": "1x2",
+          "prob": 9.1
         },
         {
-          "placar": "2x1",
-          "prob": 9.5
+          "placar": "0x1",
+          "prob": 8.7
         }
       ],
       "placar_provavel": "1x1",
-      "provavel": "casa",
-      "data": "2026-11-29T19:30",
-      "sede": "Arena MRV"
+      "provavel": "fora",
+      "data": "2026-12-02T21:30",
+      "sede": "Mangueirão"
     }
   ],
   "curva_pontos": {
@@ -784,9 +900,6 @@
       32,
       33,
       35,
-      38,
-      39,
-      40,
       41,
       42,
       43,
@@ -805,9 +918,7 @@
       56,
       57,
       58,
-      59,
       60,
-      61,
       63,
       64,
       66,
@@ -817,59 +928,48 @@
       74,
       75,
       77,
-      80,
       81,
       82,
-      83,
-      84,
-      86
+      84
     ],
     "amostras": [
-      18537,
-      6430,
-      5033,
-      12445,
-      7066,
-      10489,
-      5651,
-      6414,
-      2079,
-      27478,
-      25236,
-      18191,
-      34594,
-      48999,
-      13523,
-      21018,
-      21763,
-      9741,
-      23546,
-      28918,
-      5243,
-      23422,
-      12230,
-      6515,
-      16678,
-      15654,
-      22193,
-      1806,
-      19074,
-      5361,
-      13095,
-      7669,
-      13909,
-      18211,
-      6126,
-      5663,
-      6752,
-      7936,
-      15312,
-      1059,
-      2167,
-      1357,
-      5367,
-      7363,
-      12687
+      13605,
+      7402,
+      8993,
+      16883,
+      6455,
+      6662,
+      21360,
+      15142,
+      11161,
+      61220,
+      23921,
+      26598,
+      42369,
+      12216,
+      16982,
+      20595,
+      24622,
+      12653,
+      40568,
+      6946,
+      8822,
+      14825,
+      17502,
+      13883,
+      28615,
+      12247,
+      6895,
+      10858,
+      10858,
+      6895,
+      12247,
+      13219,
+      7730,
+      9051,
+      9051,
+      7730,
+      13219
     ],
     "titulo": [
       0.0,
@@ -906,14 +1006,6 @@
       0.0,
       0.0,
       0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      100.0,
-      100.0,
-      100.0,
       100.0,
       100.0,
       100.0
@@ -941,17 +1033,9 @@
       0.0,
       0.0,
       0.0,
-      0.0,
-      0.0,
-      0.0,
-      8.3,
-      23.5,
-      60.9,
-      64.8,
-      100.0,
-      100.0,
-      100.0,
-      100.0,
+      13.8,
+      40.6,
+      76.7,
       100.0,
       100.0,
       100.0,
@@ -974,16 +1058,8 @@
       100.0,
       100.0,
       100.0,
-      100.0,
-      91.7,
-      57.7,
-      19.1,
-      7.3,
-      0.2,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      62.9,
+      26.9,
       0.0,
       0.0,
       0.0,
@@ -1016,10 +1092,10 @@
   "limiares": {
     "salvo_99": 44,
     "salvo_95": 44,
-    "risco_50": 42,
-    "g5_50": 59,
-    "g5_90": 61,
-    "titulo_50": 80,
-    "titulo_90": 80
+    "risco_50": 43,
+    "g5_50": 60,
+    "g5_90": 63,
+    "titulo_50": 81,
+    "titulo_90": 81
   }
 }
